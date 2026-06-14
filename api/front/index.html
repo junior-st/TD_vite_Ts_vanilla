@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>front</title>
+  </head>
+  <body style="background-color: rgb(168, 168, 166);">
+    <h1 style="background-color: rgb(214, 215, 212);">Bienvenue dans ta TodoList petit Prince</h1>
+    <div id="app"></div>
+    <div id="action" style="display: flex;
+    flex-direction:column;
+    gap: 10px">
+    <div style="display: flex;
+              flex-direction:row"
+              id="insertion">
+    <input  id="insert_tache" type="text">
+    <button style="background-color: bisque;
+    display:flexbox;" id="ajout">ajoute une tache</button>
+    </div>
+    <div style="display: flex;
+            flex-direction:row">
+    <input type="text" id="supprimer_tache">
+    <button id="suppr">supprimer une tache</button>
+    </div>
+          <div style="display: flex;flex-direction: row;">
+          <input id="modif_text" type="texte">
+          <button id="md" style="width: 128px;">modifer une tache</button>
+          </div>
+    </div>
+    <button id="ls" style="width: 128px;">lister les taches </button>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
